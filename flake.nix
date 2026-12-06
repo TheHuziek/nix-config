@@ -12,7 +12,7 @@
   outputs = { self, nixpkgs, home-manager, ... }:
     let
       system = "x86_64-linux";
-      user = "usuario"; # Cambia esto por tu nombre de usuario
+      user = "thehuziek"; # Cambia esto por tu nombre de usuario
     in {
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
         inherit system;
